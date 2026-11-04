@@ -40,6 +40,30 @@
       "created_at": "2026-11-04T08:20:28.014Z",
       "sender": "ios",
       "is_cancelled": false
+    },
+    {
+      "id": "accaf10f-ded9-46b7-9bc2-4cf3391e547b",
+      "role": "agent",
+      "content": "It looks like you pasted a **Google OAuth authorization code** (`4/0A...`).\n\n* **If you were prompted by an app or terminal prompt during setup:** You'll want to paste this code into the specific app or prompt window that asked for it to complete authentication.\n* **If you were trying to connect to this agent:** You're already all set! The Antigravity agent is connected and running in your repository.\n\n> [!NOTE]\n> I have removed the authorization code from [README.md](https://github.com/ozdemirem00/my-project/blob/main/README.md) to keep your project clean and avoid committing authentication credentials.\n\nWhat would you like to build or work on in this project?",
+      "status": "completed",
+      "model": "gemini-3.8-flash-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "fcab394a-7ef4-4f30-bfd1-43b4239051f3",
+      "created_at": "2026-11-04T08:21:53.602Z",
+      "sender": "macOS",
+      "is_cancelled": false
+    },
+    {
+      "id": "b58be074-46e7-4b32-aaf0-aac00013334f",
+      "role": "user",
+      "content": "Ekranımda gormek ıstıgorum",
+      "status": "pending",
+      "model": "gemini-3.8-flash-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-11-04T08:22:33.695Z",
+      "sender": "ios",
+      "is_cancelled": false
     }
   ]
 }
